@@ -1,0 +1,115 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /* Stand-in for the PROC IMPORT of test.xlsx (the workbook is not in the repo):
+5             40 rows of 1-7 ratings with the same column names the script reads. */
+6          data test;
+7            input choice price energy_loss maintenance warranty spare_parts ease_of_install prob_solver quality;
+8            datalines;
+49         ;
+50         run;
+NOTE: DATA WORK.TEST
+
+NOTE: Processing inline DATALINES (40 lines)
+
+NOTE: The data set WORK.TEST has 40 observations and 9 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+51
+52         /* Find contents of the file */
+53         proc contents data = test;
+54         run;
+NOTE: PROC CONTENTS data=WORK.TEST
+
+55
+56
+57         /* Print the 1st 75 cases */
+58         Proc print data = test (obs = 75);
+59         run;
+NOTE: PROC PRINT data=WORK.TEST
+
+NOTE: PROC PRINT completed: 40 observations printed, 9 variables
+
+NOTE: There were 40 observations read from the data set WORK.TEST.
+NOTE: PROC PRINT elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+60
+61
+62         /* Creat a sub-dataset where spare parts is equal to 5 or 6, call the new data set sparedata */
+63         data sparedata;
+64           set test;
+65           if spare_parts= 5 or spare_parts=6;
+66         run;
+NOTE: DATA WORK.SPAREDATA
+
+
+NOTE: There were 40 observations read from the data set WORK.TEST.
+NOTE: The data set WORK.SPAREDATA has 10 observations and 9 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+67
+68         /* Creat a sub-dataset where Prob solver is greater than 4, call the new data set probdata */
+69         data probdata;
+70           set test;
+71           if prob_solver>4;
+72         run;
+NOTE: DATA WORK.PROBDATA
+
+
+NOTE: There were 40 observations read from the data set WORK.TEST.
+NOTE: The data set WORK.PROBDATA has 12 observations and 9 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+73
+74
+75         /* Merge sparedata and probdata. Name the new dataset weirddataset */
+76         data weirddataset;
+77           set probdata sparedata;
+78         run;
+NOTE: DATA WORK.WEIRDDATASET
+
+
+NOTE: There were 12 observations read from the data set WORK.PROBDATA.
+NOTE: There were 10 observations read from the data set WORK.SPAREDATA.
+NOTE: The data set WORK.WEIRDDATASET has 22 observations and 9 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+79
+80         /* Sort weirddataset by price*/
+81
+82
+83
+84
+85         /* Print result of sorting from the previous step */
+86
+87
+88         /* In the weirddataset, take the log of price. Then devide it by quality. Name the new variable "meaningless var"! */
+89
+90
+91
+92         /* Find the average for "meaningless var" */
+93
+94
+95         /* What is the correlation between meaningless var and ease of install. Explain */
+96
+97
+98
+99         /* Run a linear regression; use choice as the dep var and all other vars except for meaningless as the indep ones. Explain */
+100
+101
+102
+103        /* Run a logistic regression; use choice as the dep var and all other vars except for meaningless as the indep ones. Explain */
+104
+105
+106
+107
+108
+109
+110
+111

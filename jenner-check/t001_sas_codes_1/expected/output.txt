@@ -1,0 +1,265 @@
+                                                   The Jenner System               18:03 Tuesday, December 1, 2026     1
+
+                                                 The CONTENTS Procedure
+
+                          Data Set Name        WORK.TEST              Observations          40
+                          Member Type          DATA                   Variables             9
+                          Engine               PARQUET                Indexes               0
+                          Created              12/01/2026 18:03:20    Deleted Observations  0
+                          Last Modified        12/01/2026 18:03:20    Compressed            NO
+                          Protection                                  Sorted                NO
+                          Data Set Type
+                          Label
+                          Encoding             utf-8  Unicode (UTF-8)
+
+
+                                            Engine/Host Dependent Information
+
+ Filename           /tmp/work/r_3f1349ca88b14991a1c5656ddb9547b2/work/1e4f3fd5-8de3-4b88-a708-935f4fc572d0/test.parquet
+ Release Created    1.5.132
+ Host Created       LINUX
+ Inode Number       9373122
+ Access Permission  rw-r--r--
+ File Size (bytes)  5886
+
+
+                                      Alphabetic List of Variables and Attributes
+
+                                          #    Variable           Type    Len
+
+                                          1    choice             Num       8
+                                          7    ease_of_install    Num       8
+                                          3    energy_loss        Num       8
+                                          4    maintenance        Num       8
+                                          2    price              Num       8
+                                          8    prob_solver        Num       8
+                                          9    quality            Num       8
+                                          6    spare_parts        Num       8
+                                          5    warranty           Num       8
+
+                                                   The Jenner System               18:03 Tuesday, December 1, 2026     2
+
+                                                                                    ease_
+                                   energy_                               spare_      of_       prob_
+         Obs    choice    price      loss     maintenance    warranty     parts    install    solver    quality
+
+           1       0        3         5            3             5          3         1          6         2
+           2       1        5         4            2             5          7         7          3         7
+           3       0        5         1            6             1          2         3          4         3
+           4       0        6         3            4             1          7         6          4         3
+           5       0        4         1            3             4          2         3          5         1
+           6       1        1         1            1             5          6         1          7         6
+           7       1        1         6            6             2          3         6          1         5
+           8       0        2         1            1             7          6         5          3         3
+           9       0        5         1            4             5          3         2          4         1
+          10       1        1         2            7             7          5         3          2         5
+          11       1        4         6            6             6          4         7          2         7
+          12       0        5         7            6             1          2         1          4         5
+          13       0        2         1            2             4          5         2          1         1
+          14       0        6         6            6             5          5         2          5         5
+          15       1        3         6            7             5          4         7          1         2
+          16       1        2         4            7             6          3         7          6         7
+          17       1        5         6            4             5          2         2          7         4
+          18       1        2         4            5             5          5         3          4         2
+          19       1        4         1            2             4          5         7          3         4
+          20       0        6         3            5             3          2         5          4         5
+
+                                                   The Jenner System               18:03 Tuesday, December 1, 2026     3
+
+                                                     Obs    quality
+
+                                                       1       1
+                                                       2       1
+                                                       3       2
+                                                       4       3
+                                                       5       3
+                                                       6       3
+                                                       7       3
+                                                       8       4
+                                                       9       4
+                                                      10       5
+                                                      11       5
+                                                      12       5
+                                                      13       5
+                                                      14       5
+                                                      15       5
+                                                      16       5
+                                                      17       6
+                                                      18       7
+                                                      19       7
+
+                                                   The Jenner System               18:03 Tuesday, December 1, 2026     4
+
+                                                                                    ease_
+                                   energy_                               spare_      of_       prob_
+         Obs    choice    price      loss     maintenance    warranty     parts    install    solver    quality
+
+           1       0        6         2            6             2          3         2          5         1
+           2       0        6         2            6             2          3         2          5         1
+           3       1        2         4            5             5          5         3          4         2
+           4       0        6         3            4             1          7         6          4         3
+           5       0        5         1            6             1          2         3          4         3
+           6       0        5         7            6             6          4         4          1         3
+           7       0        1         4            5             7          5         5          1         3
+           8       1        4         4            6             7          2         7          2         4
+           9       0        5         6            5             1          3         2          3         4
+          10       0        6         6            6             5          5         2          5         5
+          11       0        6         3            5             3          2         5          4         5
+          12       1        1         6            6             2          3         6          1         5
+          13       0        5         7            6             1          2         1          4         5
+          14       0        6         6            6             5          5         2          5         5
+          15       0        6         3            5             3          2         5          4         5
+          16       1        7         7            5             6          3         5          6         5
+          17       0        6         6            1             3          4         1          4         6
+          18       1        4         6            6             6          4         7          2         7
+          19       0        4         4            5             2          4         1          2         7
+
+                                                   The Jenner System               18:03 Tuesday, December 1, 2026     5
+
+                                                  The MEANS Procedure
+
+                     Variable     N            Mean         Std Dev         Minimum         Maximum
+                     ------------------------------------------------------------------------------
+                     quality     40       4.4000000       1.9974343       1.0000000       7.0000000
+                     price       40       3.6250000       1.7641370       1.0000000       7.0000000
+                     warranty    40       4.6000000       1.9585447       1.0000000       7.0000000
+                     ------------------------------------------------------------------------------
+
+                                                   The Jenner System               18:03 Tuesday, December 1, 2026     6
+
+                                                   The CORR Procedure
+
+                                       3  Variables:  price    quality  warranty
+
+
+                                                   Simple Statistics
+
+                     Variable         N        Mean     Std Dev         Sum     Minimum     Maximum
+
+                     price           40     3.62500     1.76414   145.00000     1.00000     7.00000
+                     quality         40     4.40000     1.99743   176.00000     1.00000     7.00000
+                     warranty        40     4.60000     1.95854   184.00000     1.00000     7.00000
+
+
+                                        Pearson Correlation Coefficients, N = 40
+                                              Prob > |r| under H0: Rho=0
+
+                                                    price       quality      warranty
+
+                                   price          1.00000      -0.15281      -0.34879
+                                                                 0.3465        0.0274
+
+                                   quality       -0.15281       1.00000       0.19270
+                                                   0.3465                      0.2335
+
+                                   warranty      -0.34879       0.19270       1.00000
+                                                   0.0274        0.2335
+                                                   The Jenner System               18:03 Tuesday, December 1, 2026     7
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                               Dependent Variable: choice                                               
+
+                                         Number of Observations Read        40
+                                         Number of Observations Used        40
+
+                                                 Analysis of Variance                       
+
+                                                       Sum of     Mean
+                           Source                 DF   Squares    Square   F Value    Pr > F
+                           ---------------  --------  --------  --------  --------  --------
+                           Model                   8   6.21624   0.77703      6.41    <.0001
+                           Error                  31   3.75876   0.12125                    
+                           Corrected Total        39   9.97500                              
+
+                               Root MSE             0.34821    R-Square            0.6232
+                               Dependent Mean       0.52500    Adj R-Sq            0.5259
+                               Coeff Var           66.32572
+
+                                                  Parameter Estimates                          
+
+                        Variable               DF  Estimate  Standard Error   t Value  Pr > |t|
+                        ---------------  --------  --------  --------------  --------  --------
+                        Intercept               1  -0.66891         0.35977     -1.86    0.0725
+                        price                   1  -0.07585         0.03857     -1.97    0.0582
+                        energy_loss             1   0.00354         0.02925      0.12    0.9043
+                        maintenance             1   0.02305         0.02963      0.78    0.4424
+                        warranty                1   0.06207         0.03182      1.95    0.0602
+                        spare_parts             1  -0.01534         0.03500     -0.44    0.6643
+                        ease_of_install         1   0.10105         0.02736      3.69    0.0008
+                        prob_solver             1   0.08633         0.03269      2.64    0.0128
+                        quality                 1   0.09559         0.03040      3.14    0.0037
+
+                                                   The Jenner System               18:03 Tuesday, December 1, 2026     8
+
+                                                 The LOGISTIC Procedure
+                                                   Model Information             
+
+                                      Data Set                   WORK.TEST       
+                                      Response Variable          choice          
+                                      Number of Response Levels  2               
+                                      Model                      binary logit    
+                                      Optimization Technique     Fisher's scoring
+
+                                         Number of Observations Read        40
+                                         Number of Observations Used        40
+
+                                                    Response Profile            
+                                           Probability modeled is choice='0'    
+
+                                        Ordered Value  choice    Total Frequency
+                                        -------------  --------  ---------------
+                                                    1  0                      19
+                                                    2  1                      21
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                 Model Fit Statistics                
+
+                                  Criterion  Intercept Only  Intercept and Covariates
+                                  ---------  --------------  ------------------------
+                                  AIC                57.352                    52.042
+                                  SC                 59.041                    63.865
+                                  -2 Log L           55.352                    38.042
+
+                                         Testing Global Null Hypothesis: BETA=0      
+
+                                   Test              Chi-Square        DF  Pr > ChiSq
+                                   ----------------  ----------  --------  ----------
+                                   Likelihood Ratio     17.3093         6      0.0082
+                                   Score                14.6831         6      0.0229
+                                   Wald                  9.6642         6      0.1395
+
+                                        Analysis of Maximum Likelihood Estimates                    
+
+                    Parameter              DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+                    ---------------  --------  --------  --------------  ---------------  ----------
+                    Intercept               1    1.8933          2.1016           0.8116      0.3676
+                    price                   1    0.4130          0.2694           2.3495      0.1253
+                    energy_loss             1   -0.0699          0.2018           0.1200      0.7290
+                    maintenance             1    0.0445          0.2222           0.0401      0.8413
+                    warranty                1   -0.4355          0.2618           2.7678      0.0962
+                    spare_parts             1    0.1698          0.2475           0.4707      0.4926
+                    ease_of_install         1   -0.5116          0.2138           5.7256      0.0167
+
+                                                 Odds Ratio Estimates                    
+
+                                                               95% Wald Confidence Limits
+                              Effect           Point Estimate                            
+                              ---------------  --------------  ------------  ------------
+                              price                     1.511         0.891         2.563
+                              energy_loss               0.932         0.628         1.385
+                              maintenance               1.046         0.676         1.616
+                              warranty                  0.647         0.387         1.081
+                              spare_parts               1.185         0.730         1.925
+                              ease_of_install           0.600         0.394         0.912
+
+                             Association of Predicted Probabilities and Observed Responses
+
+                             Percent Concordant      84.5  Somers' D     0.689
+                             Percent Discordant      15.5  Gamma         0.689
+                             Percent Tied             0.0  Tau-a         0.353
+                             Pairs                    399  c             0.845
+
