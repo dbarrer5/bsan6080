@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-01T18:03:29.506005Z",
+  "_captured_run_id": "r_3f1349ca88b14991a1c5656ddb9547b2",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC REG data=WORK.TEST",
+    "NOTE: PROC LOGISTIC data=WORK.TEST",
+    "NOTE: PROC CORR data=WORK.TEST"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

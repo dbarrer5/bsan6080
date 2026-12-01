@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_sas_codes_1",
+  "source_file": "SAS Codes (1).sas",
+  "source_blob_sha": "129c525bc3d4637f863cc132994d90b82aa7a0b2",
+  "source_commit": "08d9b1740de8d594597a6db29f8494acf1e790e5",
+  "notes": "Original script with the PROC IMPORT of the unshipped test.xlsx replaced by a 40-row inline datalines step with the same column names; all analysis steps unchanged."
+}
